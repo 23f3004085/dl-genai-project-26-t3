@@ -1,0 +1,28 @@
+{
+  "params": {
+    "defect_a": {
+      "gate": false,
+      "tau": 0.2,
+      "min_comp": 50,
+      "min_total": 0
+    },
+    "defect_b": {
+      "gate": false,
+      "tau": 0.1,
+      "min_comp": 100,
+      "min_total": 0
+    },
+    "defect_c": {
+      "gate": false,
+      "tau": 0.2,
+      "min_comp": 25,
+      "min_total": 0
+    },
+    "defect_d": {
+      "gate": false,
+      "tau": 0.2,
+      "min_comp": 100,
+      "min_total": 250
+    }
+  }
+}
